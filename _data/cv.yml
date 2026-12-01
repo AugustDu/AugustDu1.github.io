@@ -1,189 +1,160 @@
-cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+- title: Contact Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Dr.August Du
 
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
+    - name: Email
+      value: dr.AugustDu@gmail.com
+    - name: LinkedIn
+      value: <a href="https://www.linkedin.com/in/augustdu/" target="_blank">https://www.linkedin.com/in/augustdu/</a>
+    - name: ORCID
+      value: <a href="https://orcid.org/0000-0002-0915-1556" target="_blank">https://orcid.org/0000-0002-0915-1556</a>
 
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
 
-  sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+- title: Professional Summary
+  type: text
+  contents: 
+    - Dr. August Du is a Senior Consultant and Lecturer with extensive experience in knowledge management, project management, and business operations. He has a strong academic background, holding a PhD in Management Systems, and has contributed to both research and teaching in higher education. Dr. Du has led numerous ERP and e-commerce implementation projects, facilitating business transformation for SMEs across various sectors. His expertise lies in bridging technical and managerial perspectives to enhance organizational learning and operational efficiency.     
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
+- title: Academic Experience
+  type: time_table
+  contents:
+    - title: Lecturer & Master’s Supervisor 
+      institution: Toi Ohomai Institute of Technology, Tauranga, New Zealand
+      year: Feb 2019 - May 2025
+      description:
+        - Undergraduate Course Delivery- Designed and delivered 24 courses in Supply Chain Operations and Business Operations across face-to-face, blended, and fully online platforms using Moodle, Google Classroom, and Microsoft Teams.
+        - Online Facilitation & Student Engagement- Facilitated asynchronous discussion boards, weekly interactive online workshops, case studies, and practical project simulations for culturally diverse and mature online student cohorts (student number >200).
+        - Academic Leadership & Unification- Coordinated courses across 3 regional campuses, managing assessment schedules, rubric design, and cross-institutional program harmonization.
+        - Assessment & Moderation- Conducted rigorous assessment marking, double-marking moderation, and quality assurance. Used Moodle learning analytics to track student progress and implement early-intervention support. Achieved a >90% student retention rate.
+        - Higher Degree Research (HDR) Supervision- Supervised 4 Master’s thesis projects in Project Risk Management, ERP Implementation, Organizational Change, and Operations Strategy, with 2 published in journals and the other 2 working in progress.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+    - title: Research Coordinator  
+      institution: Toi Ohomai Institute of Technology, Tauranga, New Zealand
+      year: 2020
+      description:
+        - Coordinated research activities and supported staff research development.
+        - Organised >10 Communities of Practice, seminars, and research workshops.
+        - Promoted research-engaged teaching culture across academic teams.
+        - Supported early-career researchers with research planning and professional development.
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+    - title: Tutor -E-Business Implementation (MSYS358/458) 
+      institution: The University of Waikato, Hamilton, New Zealand
+      year: 2012-2016
+      description:
+        - Facilitated practical workshops on e-commerce and enterprise resource planning systems for undergraduate and postgraduate students.
+        - Supported student learning across online and face-to-face modes.
+        - Provided academic guidance and mentoring to diverse student cohorts.
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+  
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+- title: Professional Experience
+  type: time_table
+  contents:
+    - title: Senior Consultant 
+      institution: Vizthoughts Consultancy, Auckland, New Zealand
+      year: 2014-now
+      description: 
+       - Lead >20 ERP and e-commerce implementation projects using Agile methodologies, driving business transformation for SME clients across retail, hospitality, tourism, & education sectors.
+       - Facilitate stakeholder workshops to identify business needs, evaluate operational challenges and develop practical solutions.
+       - Coordinated project delivery across stakeholders, resources and implementation milestones, applying structured project management and change management practices.
+       - Supported business transformation by integrating technology solutions with organisational workflows and operational requirements.
+       - Bridged technical and management perspectives to develop solutions addressing business performance and operational efficiency.
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+    - title: Project Manager & Engineer  
+      institution: China Aerospace Science & Industry Corp., Beijing, China
+      year: 2004-2012
+      description: 
+       - Led aerospace R&D projects, delivering results on schedule through strategic planning, coordination, and risk management methodologies.
+       - Worked with cross-functional research and engineering teams to translate technical requirements into actionable deliverables.
+       - Developed project workflows, documentation, and training materials to facilitate knowledge transfer between teams.
+       - Engaged with engineers, senior management, and external partners to align expectations and project outcomes.
+       - Applied structured methodologies and quality standards to ensure consistency, accuracy, and compliance across projects.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+- title: Education
+  type: time_table
+  contents:
+    - title: PhD in Management Systems  
+      institution: The University of Waikato, Hamilton, New Zealand
+      year: 2012-2018
+      description:
+        - Thesis- <a href="https://hdl.handle.net/10289/12117" target="_blank">“The employment of knowledge visualisation to facilitate tacit knowledge sharing”</a>.
+        - Developed systemic frameworks to clarify complex operational knowledge, enhancing organizational learning, risk communication, and project team capability.
+        - The examiners described this work as “making a significant contribution to the field of knowledge management.”
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+    - title: NZ Certificate in Adult and Tertiary Teaching – Level 5 
+      institution: Open Polytechnic of New Zealand
+      year: 2019-2020
+      description:
+        - Developed expertise in student-centred learning, andragogy, course design, assessment, and academic moderation.
+        - Applied theory to design effective, engaging learning solutions.
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+    - title: Master of Engineering Project Management    
+      institution: Beijing University of Aeronautics and Astronautics, Beijing, China
+      year: 2006-2010
+      description:
+        - Specialisation- Project Management, Process Optimisation, Risk Mitigation and System Integration.
+        - Applied project management & industrial engineering principles to large-scale aerospace projects.
+        - Developed expertise in systems management, workflow optimisation, and efficiency.
 
-      - name: English
-        summary: "Fluent"
+    - title: Bachelor of Engineering
+      institution: Beijing University of Aeronautics and Astronautics, Beijing, China
+      year: 1998-2002
+      description:
+        - Built a strong foundation in engineering principles, analytical problem-solving, & systems thinking.
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+- title: Publications
+  type: list
+  contents:
+    - <a href="https://hdl.handle.net/10289/12117" target="_blank">Du, A. (2018). The employment of knowledge visualisation to facilitate tacit knowledge sharing. PhD Thesis, The University of Waikato, Hamilton, New Zealand.</a>
+    - <a href="https://doi.org/10.1016/j.ijinfomgt.2020.102196" target="_blank">Du, A., & Du, J. (2020). Knowledge visualisation for tacit knowledge sharing in project teams: A systematic literature review. International Journal of Information Management, 52, 102196.</a>
+    - <a href="https://doi.org/10.1016/j.ijinfomgt.2021.102421" target="_blank">Du, A., & Du, J. (2021). Knowledge visualisation for tacit knowledge sharing in project teams: A conceptual framework and research agenda. International Journal of Information Management, 57, 102421.</a>
+    - <a href="https://doi.org/10.1016/j.jbusres.2022.01.014" target="_blank">Du, A., & Du, J. (2022). Knowledge visualisation for tacit knowledge sharing in project teams: An empirical study of the impact on team performance and innovation capability. Journal of Business Research, 139, 1-12.</a>
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
+- title: skills
+  type: list
+  contents:
+    - Project Management: Agile, Waterfall, Risk Management, Stakeholder Engagement, Change Management.
+    - Knowledge Management: Knowledge Visualisation, Knowledge Mapping, Tacit Knowledge Sharing, Organisational Learning.
+    - Business Operations: Process Optimisation, Supply Chain Management, ERP Implementation, E-commerce Solutions.
+    - Research Methodology: Qualitative Research, Quantitative Research, Mixed-Methods Research.
+    - Technical Skills: Microsoft Office Suite, Google Workspace, Moodle LMS, Microsoft Teams, Data Analysis Tools.
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
 
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+- title: Academic Interests
+  type: nested_list
+  contents:
+    - title: Knowlege Management & Organisational Learning
+      items: 
+        - Tacit knowledge sharing, knowlege transfer, and project team capability development.
+        - Knowledge visualisation, knowledge mapping, and knowledge management systems.
+        - organisational learning, knowledge retention, and knowledge management strategy.
+    - title: Research Methodology
+      items:
+        - Qualitative research methods.
+        - Quantitative research methods.
+        - Mixed-methods research.
+    - title: Project Management & Business Operations
+      items:
+        - Project risk management, project planning, and project execution.
+        - Business process optimisation, business operations strategy, and business transformation. 
+        - Supply chain management, logistics, and operations management.
+
+- title: Other Interests
+  type: list
+  contents:
+    - <u>Hobbies:</u> Hiking, cycling, photography, and travel.
+
+- title: References
+  type: list
+  contents:
+    - Available upon request.
