@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Support in need is support in deed: Teachers' Perspective of Motivating Students 
+title: Support in need is support in deed- Teachers' Perspective of Motivating Students 
 description:  teachers’ stories to deal with un/under-motivated students
 img: assets/img/3.jpg
 importance: 1
